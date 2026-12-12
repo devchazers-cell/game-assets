@@ -1,0 +1,15 @@
+{
+  "banners": [
+    {
+      "id": "newyear2027",
+      "imageUrl": "https://raw.githubusercontent.com/devchazers-cell/game-assets/main/multiplayer_golf_banner.jpg",
+      "linkUrl": "",
+      "enabled": true,
+      "startTime": "2026-12-01T00:00:00Z",
+      "endTime": "2027-01-31T23:59:59Z",
+      "priority": 1,
+      "showOncePerDay": false,
+      "version": 1
+    }
+  ]
+}
