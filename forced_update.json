@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "minimumVersion": "1.5",
+  "storeUrl": "https://play.google.com/store/apps/details?id=com.DevChazers.MultiplayerGolf",
+  "imageUrl": "https://raw.githubusercontent.com/devchazers-cell/game-assets/main/Low-Poly%20Lakeside%20Golf%20Retreat.png",
+  "title": "Update required",
+  "message": "Please update the game to continue."
+}
