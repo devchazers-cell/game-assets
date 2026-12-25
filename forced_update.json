@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "minimumVersion": "1.7",
+  "minimumVersion": "1.9",
   "storeUrl": "https://play.google.com/store/apps/details?id=com.DevChazers.MultiplayerGolf",
   "imageUrl": "https://raw.githubusercontent.com/devchazers-cell/game-assets/main/Code_Generated_Image.jpeg",
   "title": "Update required",
